@@ -1,0 +1,16 @@
+{
+  "name": "Oripa x ZJ",
+  "short_name": "Oripa x ZJ",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f2ed",
+  "theme_color": "#f4f2ed",
+  "icons": [
+    { "src": "photos/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "photos/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "photos/app-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
